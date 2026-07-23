@@ -1,0 +1,27 @@
+INFO:     Started server process [8884]
+INFO:     Waiting for application startup.
+2026-07-22T14:35:34.181890Z [info     ] app.starting                  
+2026-07-22T14:35:34.197496Z [info     ] supabase.client.creating       url=https://ylmpolxfdogchydwmast.supabase.co
+2026-07-22T14:35:36.331317Z [info     ] pg.engine.creating             url=postgresql+asyncpg://postgres.ylmpolxfdogchydwmast:Ue1CocIzdBvKGGhZ@aws-0-us-east-1.pooler.supabase.com:5432/postgres
+2026-07-22T14:35:36.518555Z [info     ] container.started             
+2026-07-22T14:35:36.518555Z [info     ] tool.registered                capabilities=['database', 'sql_query', 'read_data'] category=database tool_id=sql_tool version=0.2.0
+2026-07-22T14:35:36.518555Z [info     ] tool.registered                capabilities=['database', 'sql_query', 'read_data', 'analytics', 'reporting', 'business_intelligence'] category=database tool_id=sql_engine version=1.0.0
+2026-07-22T14:35:36.518555Z [info     ] tool.registered                capabilities=['analytics', 'data_cleaning', 'profiling', 'statistics', 'correlation', 'regression', 'forecasting', 'clustering', 'anomaly_detection', 'time_series', 'hypothesis_testing', 'feature_engineering', 'recommendation'] category=analytics tool_id=python_engine version=1.0.0
+2026-07-22T14:35:36.534191Z [info     ] tool.registered                capabilities=['analytics', 'python_analysis', 'statistics', 'computation'] category=analytics tool_id=python_tool version=0.1.0
+2026-07-22T14:35:36.534191Z [info     ] tool.registered                capabilities=['visualization', 'chart_generation', 'plotting'] category=visualization tool_id=chart_tool version=0.1.0
+2026-07-22T14:35:36.534191Z [info     ] tool.registered                capabilities=['reporting', 'pdf_generation', 'report_generation'] category=reporting tool_id=pdf_tool version=0.1.0
+2026-07-22T14:35:36.534191Z [info     ] tool.registered                capabilities=['reporting', 'excel_generation', 'spreadsheet'] category=reporting tool_id=excel_tool version=0.1.0
+2026-07-22T14:35:36.534191Z [info     ] tool.registered                capabilities=['files', 'csv_processing', 'file_parsing'] category=files tool_id=csv_tool version=0.1.0
+2026-07-22T14:35:36.542601Z [info     ] tool.registered                capabilities=['external_api', 'rest_call', 'http_request'] category=external_api tool_id=rest_api_tool version=0.1.0
+2026-07-22T14:35:36.543430Z [info     ] tool.registered                capabilities=['research', 'web_research', 'search'] category=research tool_id=research_tool version=0.1.0
+2026-07-22T14:35:36.543430Z [info     ] tool.registered                capabilities=['communication', 'email_send', 'notification'] category=communication tool_id=email_tool version=0.1.0
+2026-07-22T14:35:36.543430Z [info     ] tool.registered                capabilities=['memory', 'memory_store', 'memory_retrieve'] category=memory tool_id=memory_tool version=0.1.0
+2026-07-22T14:35:36.543430Z [info     ] app.tools_registered          
+2026-07-22T14:35:36.543430Z [info     ] app.ready                     
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8000): [winerror 10048] only one usage of each socket address (protocol/network address/port) is normally permitted
+INFO:     Waiting for application shutdown.
+2026-07-22T14:35:36.543430Z [info     ] app.stopping                  
+2026-07-22T14:35:36.543430Z [info     ] container.stopped             
+2026-07-22T14:35:36.543430Z [info     ] app.stopped                   
+INFO:     Application shutdown complete.

@@ -1,0 +1,62 @@
+2026-07-22T14:32:37.241802Z [info     ] app.starting                  
+2026-07-22T14:32:37.407148Z [info     ] supabase.client.creating       url=https://ylmpolxfdogchydwmast.supabase.co
+2026-07-22T14:32:40.174595Z [info     ] pg.engine.creating             url=postgresql+asyncpg://postgres.ylmpolxfdogchydwmast:Ue1CocIzdBvKGGhZ@aws-0-us-east-1.pooler.supabase.com:5432/postgres
+2026-07-22T14:32:40.590217Z [info     ] container.started             
+2026-07-22T14:32:40.730099Z [info     ] tool.registered                capabilities=['database', 'sql_query', 'read_data'] category=database tool_id=sql_tool version=0.2.0
+2026-07-22T14:32:41.047271Z [info     ] tool.registered                capabilities=['database', 'sql_query', 'read_data', 'analytics', 'reporting', 'business_intelligence'] category=database tool_id=sql_engine version=1.0.0
+2026-07-22T14:32:41.086103Z [info     ] tool.registered                capabilities=['analytics', 'data_cleaning', 'profiling', 'statistics', 'correlation', 'regression', 'forecasting', 'clustering', 'anomaly_detection', 'time_series', 'hypothesis_testing', 'feature_engineering', 'recommendation'] category=analytics tool_id=python_engine version=1.0.0
+2026-07-22T14:32:41.127157Z [info     ] tool.registered                capabilities=['analytics', 'python_analysis', 'statistics', 'computation'] category=analytics tool_id=python_tool version=0.1.0
+2026-07-22T14:32:41.147778Z [info     ] tool.registered                capabilities=['visualization', 'chart_generation', 'plotting'] category=visualization tool_id=chart_tool version=0.1.0
+2026-07-22T14:32:41.183522Z [info     ] tool.registered                capabilities=['reporting', 'pdf_generation', 'report_generation'] category=reporting tool_id=pdf_tool version=0.1.0
+2026-07-22T14:32:41.214766Z [info     ] tool.registered                capabilities=['reporting', 'excel_generation', 'spreadsheet'] category=reporting tool_id=excel_tool version=0.1.0
+2026-07-22T14:32:41.261749Z [info     ] tool.registered                capabilities=['files', 'csv_processing', 'file_parsing'] category=files tool_id=csv_tool version=0.1.0
+2026-07-22T14:32:41.308612Z [info     ] tool.registered                capabilities=['external_api', 'rest_call', 'http_request'] category=external_api tool_id=rest_api_tool version=0.1.0
+2026-07-22T14:32:41.355500Z [info     ] tool.registered                capabilities=['research', 'web_research', 'search'] category=research tool_id=research_tool version=0.1.0
+2026-07-22T14:32:41.386754Z [info     ] tool.registered                capabilities=['communication', 'email_send', 'notification'] category=communication tool_id=email_tool version=0.1.0
+2026-07-22T14:32:41.417999Z [info     ] tool.registered                capabilities=['memory', 'memory_store', 'memory_retrieve'] category=memory tool_id=memory_tool version=0.1.0
+2026-07-22T14:32:41.449275Z [info     ] app.tools_registered          
+2026-07-22T14:32:41.449275Z [info     ] app.ready                     
+2026-07-22T14:44:26.194571Z [info     ] http.request                   latency_ms=2.88 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:52767 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
+2026-07-22T14:44:26.477808Z [info     ] http.request                   latency_ms=2.21 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:52767 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
+2026-07-22T14:44:26.698638Z [info     ] http.request                   latency_ms=2.05 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:52767 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
+2026-07-22T14:44:26.928976Z [info     ] http.request                   latency_ms=2.14 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:52767 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
+2026-07-22T14:47:04.402352Z [info     ] http.request                   latency_ms=38.67 method=GET path=/health status=200
+INFO:     127.0.0.1:52848 - "GET /health HTTP/1.1" 200 OK
+2026-07-22T14:47:04.496103Z [info     ] http.request                   latency_ms=1.91 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:52849 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
+2026-07-22T14:47:04.716463Z [info     ] http.request                   latency_ms=1.6 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:52849 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
+2026-07-22T14:47:04.903943Z [info     ] http.request                   latency_ms=1.76 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:52849 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
+2026-07-22T14:47:05.388336Z [info     ] http.request                   latency_ms=1.77 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:52849 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
+2026-07-22T14:47:37.721213Z [info     ] http.request                   latency_ms=1.77 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:52862 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
+2026-07-22T14:47:37.937664Z [info     ] http.request                   latency_ms=1.55 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:52862 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
+2026-07-22T14:48:12.475919Z [info     ] http.request                   latency_ms=3.09 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:52870 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
+2026-07-22T14:48:12.786831Z [info     ] http.request                   latency_ms=1.48 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:52870 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
+HTTP Request: POST https://ylmpolxfdogchydwmast.supabase.co/auth/v1/signup?redirect_to=0.0.0.0%3A8000%2Fverify-email "HTTP/2 200 OK"
+(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\Lumina Data Specialist\Backend\.venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+INFO:     127.0.0.1:52876 - "POST /auth/register HTTP/1.1" 500 Internal Server Error
+HTTP Request: POST https://ylmpolxfdogchydwmast.supabase.co/auth/v1/signup?redirect_to=0.0.0.0%3A8000%2Fverify-email "HTTP/2 429 Too Many Requests"
+INFO:     127.0.0.1:52880 - "POST /auth/register HTTP/1.1" 500 Internal Server Error
+2026-07-22T15:35:18.756367Z [info     ] http.request                   latency_ms=12.41 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:55258 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
+2026-07-22T15:37:04.394510Z [info     ] http.request                   latency_ms=4.42 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:55329 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
+2026-07-22T15:44:41.428669Z [info     ] http.request                   latency_ms=2.75 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:55755 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
+2026-07-22T15:52:04.626465Z [info     ] http.request                   latency_ms=2.64 method=GET path=/auth/me status=422
+INFO:     127.0.0.1:56162 - "GET /auth/me HTTP/1.1" 422 Unprocessable Entity
