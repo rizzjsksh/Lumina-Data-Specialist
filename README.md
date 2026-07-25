@@ -1,4 +1,4 @@
-# Lumina Frontend
+# Lumina Data Specialist
 
 Enterprise AI Data Analyst Platform - Frontend Foundation
 
@@ -46,8 +46,8 @@ This is the production-ready frontend foundation for Lumina, an Enterprise AI Da
 
 ```bash
 # Clone repository
-git clone <repository-url>
-cd lumina-frontend
+git clone https://github.com/rizzjsksh/Lumina-Data-Specialist.git
+cd Lumina-Data-Specialist
 
 # Install dependencies
 npm install
